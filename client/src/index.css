@@ -1,0 +1,96 @@
+:root {
+  --bg-deep: #000000;
+  --bg: #0a0a0a;
+  --surface: rgba(18, 18, 18, 0.88);
+  --surface-solid: #141414;
+  --surface2: #1f1f1f;
+  --surface-hover: #2a2a2a;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-bright: rgba(249, 115, 22, 0.5);
+  --text: #ffffff;
+  --muted: #a8a8a8;
+  --accent: #f97316;
+  --accent-bright: #fb923c;
+  --accent-glow: rgba(249, 115, 22, 0.45);
+  --orange-dark: #c2410c;
+  --gold: #f97316;
+  --gold-dim: #ea580c;
+  --win: #4ade80;
+  --win-glow: rgba(74, 222, 128, 0.3);
+  --loss: #f87171;
+  --loss-glow: rgba(248, 113, 113, 0.3);
+  --tie: #ffffff;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --font-display: "Bebas Neue", Impact, sans-serif;
+  --font-body: "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 40px rgba(249, 115, 22, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg-deep);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(90px);
+  opacity: 0.35;
+}
+
+body::before {
+  width: 420px;
+  height: 420px;
+  top: -100px;
+  right: -60px;
+  background: radial-gradient(circle, #ea580c 0%, transparent 70%);
+}
+
+body::after {
+  width: 360px;
+  height: 360px;
+  bottom: -80px;
+  left: -40px;
+  background: radial-gradient(circle, #292929 0%, transparent 70%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+}

@@ -1,0 +1,4526 @@
+{
+  "generatedAt": "2026-05-20T15:14:05.003598",
+  "gameCount": 27,
+  "errors": [],
+  "games": [
+    {
+      "id": "2026-03-20_BuildingChampionsGryszowka13U_vs_Competi",
+      "filename": "BuildingChampionsGryszowka13U_vs_CompetitiveEdgeRucker13U_Mar_20_2026.pdf",
+      "date": "2026-03-20",
+      "opponent": "Building Champions Gryszowka13 U",
+      "home_away": "home",
+      "our_score": 9,
+      "opp_score": 1,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "P",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 1,
+          "r": 2,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 2,
+          "h": 2,
+          "rbi": 5,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "LF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 3.0,
+          "h": 1,
+          "r": 1,
+          "er": 0,
+          "bb": 3,
+          "so": 6,
+          "hr": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 2.0,
+          "h": 3,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-20_CompetitiveEdgeRucker13U_vs_Prime2717Kra",
+      "filename": "CompetitiveEdgeRucker13U_vs_Prime2717Kraft13U_Mar_20_2026.pdf",
+      "date": "2026-03-20",
+      "opponent": "Prime2717 Kraft13 U",
+      "home_away": "away",
+      "our_score": 3,
+      "opp_score": 7,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "1B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "P",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 3.0,
+          "h": 4,
+          "r": 3,
+          "er": 1,
+          "bb": 1,
+          "so": 4,
+          "hr": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "ip": 2.2,
+          "h": 6,
+          "r": 4,
+          "er": 4,
+          "bb": 0,
+          "so": 4,
+          "hr": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 0.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 2,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-22_BuildingChampionsGryszowka13U_vs_Competi",
+      "filename": "BuildingChampionsGryszowka13U_vs_CompetitiveEdgeRucker13U_Mar_22_2026.pdf",
+      "date": "2026-03-22",
+      "opponent": "Building Champions Gryszowka13 U",
+      "home_away": "home",
+      "our_score": 5,
+      "opp_score": 4,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 0,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 1.2,
+          "h": 0,
+          "r": 1,
+          "er": 0,
+          "bb": 3,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "ip": 3.1,
+          "h": 4,
+          "r": 2,
+          "er": 2,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 1.0,
+          "h": 1,
+          "r": 1,
+          "er": 1,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-22_CompetitiveEdgeRucker13U_vs_EngagedAthle",
+      "filename": "CompetitiveEdgeRucker13U_vs_EngagedAthleticsEickman13U_Mar_22_2026.pdf",
+      "date": "2026-03-22",
+      "opponent": "Engaged Athletics Eickman13 U",
+      "home_away": "away",
+      "our_score": 2,
+      "opp_score": 12,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 1,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "P",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 0,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "LF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "LF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 1.2,
+          "h": 8,
+          "r": 8,
+          "er": 7,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "ip": 1.0,
+          "h": 2,
+          "r": 4,
+          "er": 0,
+          "bb": 3,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 0.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-27_CompetitiveEdgeRucker13U_vs_816Futures13",
+      "filename": "CompetitiveEdgeRucker13U_vs_816Futures13U_Mar_27_2026.pdf",
+      "date": "2026-03-27",
+      "opponent": "816 Futures13 U",
+      "home_away": "away",
+      "our_score": 23,
+      "opp_score": 2,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "1B",
+          "ab": 4,
+          "r": 1,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 3,
+          "h": 1,
+          "rbi": 2,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 1,
+          "r": 3,
+          "h": 1,
+          "rbi": 1,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 2,
+          "h": 0,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 2,
+          "r": 3,
+          "h": 2,
+          "rbi": 2,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 3,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 3,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 3,
+          "r": 2,
+          "h": 3,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": null,
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 2,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "M Stout",
+          "number": 8,
+          "ip": 1.2,
+          "h": 0,
+          "r": 2,
+          "er": 0,
+          "bb": 4,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "ip": 1.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-27_CompetitiveEdgeRucker13U_vs_YBCFUNK13U_M",
+      "filename": "CompetitiveEdgeRucker13U_vs_YBCFUNK13U_Mar_27_2026.pdf",
+      "date": "2026-03-27",
+      "opponent": "YBCFUNK13 U",
+      "home_away": "away",
+      "our_score": 28,
+      "opp_score": 0,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "SS",
+          "ab": 4,
+          "r": 3,
+          "h": 4,
+          "rbi": 4,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "P",
+          "ab": 4,
+          "r": 4,
+          "h": 3,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "1B",
+          "ab": 3,
+          "r": 4,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 4,
+          "r": 2,
+          "h": 2,
+          "rbi": 6,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 4,
+          "r": 2,
+          "h": 3,
+          "rbi": 3,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 3,
+          "r": 2,
+          "h": 0,
+          "rbi": 2,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 2,
+          "r": 3,
+          "h": 1,
+          "rbi": 3,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "CF",
+          "ab": 4,
+          "r": 2,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 0,
+          "r": 3,
+          "h": 0,
+          "rbi": 0,
+          "bb": 3,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "LF",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 4,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 1.0,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "ip": 1.0,
+          "h": 1,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "T Willia\u2026",
+          "number": 26,
+          "ip": 1.0,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-29_BarnstormersAkin_vs_CompetitiveEdgeRucke",
+      "filename": "BarnstormersAkin_vs_CompetitiveEdgeRucker13U_Mar_29_2026.pdf",
+      "date": "2026-03-29",
+      "opponent": "Barnstormers Akin",
+      "home_away": "home",
+      "our_score": 7,
+      "opp_score": 6,
+      "result": "W",
+      "batting": [
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 4,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 3
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "RF",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "P",
+          "ab": 3,
+          "r": 2,
+          "h": 3,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 2.0,
+          "h": 3,
+          "r": 2,
+          "er": 2,
+          "bb": 2,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "ip": 2.0,
+          "h": 6,
+          "r": 4,
+          "er": 3,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 2.0,
+          "h": 2,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 3,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-03-29_PinnacleProspects13u_vs_CompetitiveEdgeR",
+      "filename": "PinnacleProspects13u_vs_CompetitiveEdgeRucker13U_Mar_29_2026.pdf",
+      "date": "2026-03-29",
+      "opponent": "Pinnacle Prospects13 u",
+      "home_away": "home",
+      "our_score": 9,
+      "opp_score": 3,
+      "result": "W",
+      "batting": [
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 4,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "CF",
+          "ab": 1,
+          "r": 2,
+          "h": 1,
+          "rbi": 1,
+          "bb": 3,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "P",
+          "ab": 2,
+          "r": 2,
+          "h": 1,
+          "rbi": 2,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 4,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 2,
+          "so": 1
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "SS",
+          "ab": 0,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 3,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 2,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 6.0,
+          "h": 9,
+          "r": 3,
+          "er": 3,
+          "bb": 1,
+          "so": 6,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 1.0,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-10_CompetitiveEdgeRucker13U_vs_EngagedAthle",
+      "filename": "CompetitiveEdgeRucker13U_vs_EngagedAthleticsEickman13U_Apr_10_2026.pdf",
+      "date": "2026-04-10",
+      "opponent": "Engaged Athletics Eickman13 U",
+      "home_away": "away",
+      "our_score": 11,
+      "opp_score": 1,
+      "result": "W",
+      "batting": [
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 2,
+          "r": 2,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 2,
+          "h": 2,
+          "rbi": 2,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 2,
+          "r": 0,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "SS",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 1,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 4.0,
+          "h": 3,
+          "r": 1,
+          "er": 1,
+          "bb": 1,
+          "so": 6,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-10_SandlotKCBlack13U_vs_CompetitiveEdgeRuck",
+      "filename": "SandlotKCBlack13U_vs_CompetitiveEdgeRucker13U_Apr_10_2026.pdf",
+      "date": "2026-04-10",
+      "opponent": "Sandlot KCBlack13 U",
+      "home_away": "home",
+      "our_score": 8,
+      "opp_score": 7,
+      "result": "W",
+      "batting": [
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 2,
+          "r": 2,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 0,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "LF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 3.0,
+          "h": 0,
+          "r": 1,
+          "er": 0,
+          "bb": 0,
+          "so": 3,
+          "hr": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 0.1,
+          "h": 1,
+          "r": 3,
+          "er": 1,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "ip": 0.2,
+          "h": 2,
+          "r": 1,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 2.0,
+          "h": 3,
+          "r": 2,
+          "er": 1,
+          "bb": 0,
+          "so": 5,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-12_BCHernandez13U_vs_CompetitiveEdgeRucker1",
+      "filename": "BCHernandez13U_vs_CompetitiveEdgeRucker13U_Apr_12_2026.pdf",
+      "date": "2026-04-12",
+      "opponent": "BCHernandez13 U",
+      "home_away": "home",
+      "our_score": 7,
+      "opp_score": 10,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 0,
+          "r": 2,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 1,
+          "r": 2,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "SS",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 3,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 0,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 1,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 1.0,
+          "h": 2,
+          "r": 4,
+          "er": 4,
+          "bb": 4,
+          "so": 3,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 1.0,
+          "h": 7,
+          "r": 6,
+          "er": 6,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 1.0,
+          "h": 1,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-18_CompetitiveEdgeRucker13U_vs_EngagedAthle",
+      "filename": "CompetitiveEdgeRucker13U_vs_EngagedAthleticsSmith13U_Apr_18_2026.pdf",
+      "date": "2026-04-18",
+      "opponent": "Engaged Athletics Smith13 U",
+      "home_away": "away",
+      "our_score": 14,
+      "opp_score": 0,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 3,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 2,
+          "r": 1,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 2,
+          "r": 2,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "RF",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "LF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 4.0,
+          "h": 4,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 3,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-18_Prime2717Kraft13U_vs_CompetitiveEdgeRuck",
+      "filename": "Prime2717Kraft13U_vs_CompetitiveEdgeRucker13U_Apr_18_2026.pdf",
+      "date": "2026-04-18",
+      "opponent": "Prime2717 Kraft13 U",
+      "home_away": "home",
+      "our_score": 3,
+      "opp_score": 6,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "P",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "SS",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "LF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 3.0,
+          "h": 5,
+          "r": 4,
+          "er": 4,
+          "bb": 1,
+          "so": 4,
+          "hr": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 1.0,
+          "h": 2,
+          "r": 2,
+          "er": 2,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 2.0,
+          "h": 2,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 3,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-19_MissouriBaseballAcademy13USeymour_vs_Com",
+      "filename": "MissouriBaseballAcademy13USeymour_vs_CompetitiveEdgeRucker13U_Apr_19_2026.pdf",
+      "date": "2026-04-19",
+      "opponent": "Missouri Baseball Academy13 USeymour",
+      "home_away": "home",
+      "our_score": 3,
+      "opp_score": 5,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 1.2,
+          "h": 3,
+          "r": 1,
+          "er": 0,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 3.0,
+          "h": 5,
+          "r": 4,
+          "er": 2,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 0.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-24_CompetitiveEdgeRucker13U_vs_Jaguars13U_A",
+      "filename": "CompetitiveEdgeRucker13U_vs_Jaguars13U_Apr_24_2026.pdf",
+      "date": "2026-04-24",
+      "opponent": "Jaguars13 U",
+      "home_away": "away",
+      "our_score": 5,
+      "opp_score": 3,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "LF",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 3,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "P",
+          "ab": 3,
+          "r": 0,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 2
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 2.0,
+          "h": 5,
+          "r": 2,
+          "er": 2,
+          "bb": 1,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 2.0,
+          "h": 2,
+          "r": 1,
+          "er": 1,
+          "bb": 2,
+          "so": 3,
+          "hr": 0
+        },
+        {
+          "name": "C Ruck\u2026",
+          "number": 10,
+          "ip": 0.2,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 0.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-24_CompetitiveEdgeRucker13U_vs_Prime2717Kra",
+      "filename": "CompetitiveEdgeRucker13U_vs_Prime2717Kraft13U_Apr_24_2026.pdf",
+      "date": "2026-04-24",
+      "opponent": "Prime2717 Kraft13 U",
+      "home_away": "away",
+      "our_score": 6,
+      "opp_score": 6,
+      "result": "T",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "C",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "SS",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 2,
+          "r": 2,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 2,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 0.1,
+          "h": 4,
+          "r": 4,
+          "er": 4,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 0.2,
+          "h": 1,
+          "r": 2,
+          "er": 1,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 5.0,
+          "h": 4,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 5,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-04-26_CompetitiveEdgeRucker13U_vs_Prime2717Kra",
+      "filename": "CompetitiveEdgeRucker13U_vs_Prime2717Kraft13U_Apr_26_2026.pdf",
+      "date": "2026-04-26",
+      "opponent": "Prime2717 Kraft13 U",
+      "home_away": "away",
+      "our_score": 1,
+      "opp_score": 2,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "P",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 5.0,
+          "h": 3,
+          "r": 2,
+          "er": 0,
+          "bb": 4,
+          "so": 5,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-01_CompetitiveEdgeRucker13U_vs_NBA13uMarucc",
+      "filename": "CompetitiveEdgeRucker13U_vs_NBA13uMarucciFisher_May_1_2026.pdf",
+      "date": "2026-05-01",
+      "opponent": "NBA13 u Marucci Fisher",
+      "home_away": "away",
+      "our_score": 10,
+      "opp_score": 4,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 3,
+          "r": 2,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "LF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 2,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "SS",
+          "ab": 1,
+          "r": 3,
+          "h": 1,
+          "rbi": 4,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 3,
+          "r": 0,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "McInvale",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "ip": 2.0,
+          "h": 4,
+          "r": 3,
+          "er": 3,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "ip": 4.0,
+          "h": 4,
+          "r": 1,
+          "er": 1,
+          "bb": 0,
+          "so": 1,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-01_YBCNolte13U_vs_CompetitiveEdgeRucker13U_",
+      "filename": "YBCNolte13U_vs_CompetitiveEdgeRucker13U_May_1_2026.pdf",
+      "date": "2026-05-01",
+      "opponent": "YBCNolte13 U",
+      "home_away": "home",
+      "our_score": 5,
+      "opp_score": 7,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "LF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 3
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "2B",
+          "ab": 0,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 3,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "McInvale",
+          "number": 99,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "H Moran",
+          "number": 1,
+          "ip": 3.1,
+          "h": 4,
+          "r": 2,
+          "er": 0,
+          "bb": 1,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 3.2,
+          "h": 8,
+          "r": 5,
+          "er": 5,
+          "bb": 0,
+          "so": 4,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-03_CompetitiveEdgeRucker13U_vs_KCImpactWhit",
+      "filename": "CompetitiveEdgeRucker13U_vs_KCImpactWhite13U_May_3_2026.pdf",
+      "date": "2026-05-03",
+      "opponent": "KCImpact White13 U",
+      "home_away": "away",
+      "our_score": 11,
+      "opp_score": 1,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 2,
+          "r": 2,
+          "h": 2,
+          "rbi": 2,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 1,
+          "r": 2,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 3,
+          "r": 2,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "McInvale",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        }
+      ],
+      "pitching": [
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 2.2,
+          "h": 3,
+          "r": 1,
+          "er": 1,
+          "bb": 1,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "ip": 2.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-03_CompetitiveEdgeRucker13U_vs_OldSchoolDuc",
+      "filename": "CompetitiveEdgeRucker13U_vs_OldSchoolDucksMossige13U_May_3_2026.pdf",
+      "date": "2026-05-03",
+      "opponent": "Old School Ducks Mossige13 U",
+      "home_away": "away",
+      "our_score": 7,
+      "opp_score": 9,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "LF",
+          "ab": 3,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "2B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "McInvale",
+          "number": 99,
+          "position": "RF",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 2.0,
+          "h": 8,
+          "r": 5,
+          "er": 2,
+          "bb": 2,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 1.1,
+          "h": 1,
+          "r": 2,
+          "er": 0,
+          "bb": 3,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 2.2,
+          "h": 3,
+          "r": 2,
+          "er": 0,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-15_CompetitiveEdgeRucker13U_vs_13UCavaliers",
+      "filename": "CompetitiveEdgeRucker13U_vs_13UCavaliersWhite13U_May_15_2026.pdf",
+      "date": "2026-05-15",
+      "opponent": "13 UCavaliers White13 U",
+      "home_away": "away",
+      "our_score": 11,
+      "opp_score": 3,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "RF",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "SS",
+          "ab": 1,
+          "r": 2,
+          "h": 1,
+          "rbi": 1,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "P",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 2,
+          "r": 2,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 2,
+          "rbi": 3,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "position": "LF",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        }
+      ],
+      "pitching": [
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 2.1,
+          "h": 1,
+          "r": 1,
+          "er": 1,
+          "bb": 3,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 3.2,
+          "h": 1,
+          "r": 2,
+          "er": 0,
+          "bb": 2,
+          "so": 3,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-15_CompetitiveEdgeRucker13U_vs_BuildingCham",
+      "filename": "CompetitiveEdgeRucker13U_vs_BuildingChampionsGryszowka13U_May_15_2026.pdf",
+      "date": "2026-05-15",
+      "opponent": "Building Champions Gryszowka13 U",
+      "home_away": "away",
+      "our_score": 10,
+      "opp_score": 7,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "LF",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Burris",
+          "number": 32,
+          "position": "P",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 1,
+          "bb": 1,
+          "so": 1
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 2,
+          "h": 2,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 3,
+          "r": 1,
+          "h": 3,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        }
+      ],
+      "pitching": [
+        {
+          "name": "L Burris",
+          "number": 32,
+          "ip": 3.1,
+          "h": 6,
+          "r": 5,
+          "er": 4,
+          "bb": 2,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "ip": 0.0,
+          "h": 1,
+          "r": 2,
+          "er": 2,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 1.2,
+          "h": 1,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 1.0,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 3,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-17_CompetitiveEdgeRucker13U_vs_EngagedAthle",
+      "filename": "CompetitiveEdgeRucker13U_vs_EngagedAthleticsEickman13U_May_17_2026.pdf",
+      "date": "2026-05-17",
+      "opponent": "Engaged Athletics Eickman13 U",
+      "home_away": "away",
+      "our_score": 9,
+      "opp_score": 6,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "LF",
+          "ab": 3,
+          "r": 1,
+          "h": 2,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 2,
+          "h": 3,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "P",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "RF",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M May",
+          "number": 5,
+          "position": "RF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        }
+      ],
+      "pitching": [
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 0.2,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 1.0,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 2,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-17_CompetitiveEdgeRucker13U_vs_OzarkMountai",
+      "filename": "CompetitiveEdgeRucker13U_vs_OzarkMountainSaints13U_May_17_2026.pdf",
+      "date": "2026-05-17",
+      "opponent": "Ozark Mountain Saints13 U",
+      "home_away": "away",
+      "our_score": 12,
+      "opp_score": 9,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "CF",
+          "ab": 3,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 1,
+          "r": 3,
+          "h": 1,
+          "rbi": 2,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "P",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 2,
+          "r": 1,
+          "h": 2,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "2B",
+          "ab": 0,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "3B",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 2,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "M May",
+          "number": 5,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "position": "LF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "A Batch\u2026",
+          "number": 32,
+          "ip": 0.0,
+          "h": 3,
+          "r": 2,
+          "er": 2,
+          "bb": 2,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 1.0,
+          "h": 2,
+          "r": 2,
+          "er": 2,
+          "bb": 2,
+          "so": 2,
+          "hr": 0
+        },
+        {
+          "name": "M May",
+          "number": 5,
+          "ip": 0.2,
+          "h": 0,
+          "r": 4,
+          "er": 0,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "ip": 0.0,
+          "h": 1,
+          "r": 1,
+          "er": 1,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "ip": 0.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-17_CompetitiveEdgeRucker13U_vs_YBCNolte13U_",
+      "filename": "CompetitiveEdgeRucker13U_vs_YBCNolte13U_May_17_2026.pdf",
+      "date": "2026-05-17",
+      "opponent": "YBCNolte13 U",
+      "home_away": "away",
+      "our_score": 0,
+      "opp_score": 10,
+      "result": "L",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "2B",
+          "ab": 1,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "SS",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "C",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "3B",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "LF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "P",
+          "ab": 1,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": null,
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M May",
+          "number": 5,
+          "position": "RF",
+          "ab": 1,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "position": "LF",
+          "ab": 1,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "H Moran",
+          "number": 1,
+          "ip": 2.1,
+          "h": 4,
+          "r": 5,
+          "er": 4,
+          "bb": 1,
+          "so": 1,
+          "hr": 0
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "ip": 0.1,
+          "h": 3,
+          "r": 3,
+          "er": 3,
+          "bb": 0,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "ip": 0.1,
+          "h": 0,
+          "r": 0,
+          "er": 0,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "M May",
+          "number": 5,
+          "ip": 0.2,
+          "h": 2,
+          "r": 2,
+          "er": 2,
+          "bb": 2,
+          "so": 0,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "2026-05-17_KCImpactWhite13U_vs_CompetitiveEdgeRucke",
+      "filename": "KCImpactWhite13U_vs_CompetitiveEdgeRucker13U_May_17_2026.pdf",
+      "date": "2026-05-17",
+      "opponent": "KCImpact White13 U",
+      "home_away": "home",
+      "our_score": 7,
+      "opp_score": 6,
+      "result": "W",
+      "batting": [
+        {
+          "name": "T Fehling",
+          "number": 42,
+          "position": "2B",
+          "ab": 3,
+          "r": 0,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "L Easley",
+          "number": 23,
+          "position": "C",
+          "ab": 2,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "P Thomas",
+          "number": 21,
+          "position": "SS",
+          "ab": 2,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "A Batcheler",
+          "number": 3,
+          "position": "CF",
+          "ab": 3,
+          "r": 2,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Rucker",
+          "number": 10,
+          "position": "1B",
+          "ab": 3,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "C Hutsler",
+          "number": 22,
+          "position": "3B",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 1,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "H Moran",
+          "number": 1,
+          "position": "P",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 2
+        },
+        {
+          "name": "M Stout",
+          "number": 8,
+          "position": "1B",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 1,
+          "bb": 0,
+          "so": 0
+        },
+        {
+          "name": "E Smith",
+          "number": 99,
+          "position": "LF",
+          "ab": 0,
+          "r": 1,
+          "h": 0,
+          "rbi": 0,
+          "bb": 2,
+          "so": 0
+        },
+        {
+          "name": "T Williams",
+          "number": 26,
+          "position": "RF",
+          "ab": 1,
+          "r": 1,
+          "h": 1,
+          "rbi": 0,
+          "bb": 1,
+          "so": 0
+        },
+        {
+          "name": "E Elliott",
+          "number": 7,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 0,
+          "rbi": 0,
+          "bb": 0,
+          "so": 1
+        },
+        {
+          "name": "M May",
+          "number": 5,
+          "position": "RF",
+          "ab": 2,
+          "r": 0,
+          "h": 1,
+          "rbi": 2,
+          "bb": 0,
+          "so": 1
+        }
+      ],
+      "pitching": [
+        {
+          "name": "H Moran",
+          "number": 1,
+          "ip": 2.0,
+          "h": 2,
+          "r": 4,
+          "er": 2,
+          "bb": 1,
+          "so": 0,
+          "hr": 0
+        },
+        {
+          "name": "P Thom\u2026",
+          "number": 21,
+          "ip": 2.0,
+          "h": 2,
+          "r": 1,
+          "er": 1,
+          "bb": 0,
+          "so": 0,
+          "hr": 1
+        },
+        {
+          "name": "A Batch\u2026",
+          "number": 3,
+          "ip": 1.2,
+          "h": 1,
+          "r": 1,
+          "er": 1,
+          "bb": 0,
+          "so": 4,
+          "hr": 0
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}

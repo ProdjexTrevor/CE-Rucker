@@ -1,0 +1,16 @@
+{
+  "name": "gamechanger-stat-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "parse": "python scripts/parse_pdfs.py && python scripts/parse_csv.py && node scripts/sync-data.cjs",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
