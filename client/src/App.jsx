@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 import FieldingView from "./FieldingView";
 import HomeTrends from "./HomeTrends";
+import { loadDashboardData } from "./lib/loadData";
+import { computeDashboardStats } from "./lib/stats";
 import { fmtAvg, fmtEra, fmtIp, fmtPct } from "./utils";
 
 const PERIOD_LABELS = {
@@ -97,40 +99,36 @@ function StatsPanel({ title, periodStats, type, seasonPlayer }) {
 export default function App() {
   const [roster, setRoster] = useState(null);
   const [games, setGames] = useState([]);
-  const [stats, setStats] = useState(null);
   const [player, setPlayer] = useState("");
   const [dateFrom, setDateFrom] = useState("");
   const [dateTo, setDateTo] = useState("");
   const [tab, setTab] = useState("home");
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState(null);
 
   useEffect(() => {
-    Promise.all([fetch("/api/roster").then((r) => r.json()), fetch("/api/games").then((r) => r.json())])
-      .then(([rosterData, gamesData]) => {
+    loadDashboardData()
+      .then(({ roster: rosterData, games: gamesList }) => {
         setRoster(rosterData);
-        setGames(gamesData.games);
-        if (gamesData.games.length) {
-          const dates = gamesData.games.map((g) => g.date).sort();
+        setGames(gamesList);
+        if (gamesList.length) {
+          const dates = gamesList.map((g) => g.date).sort();
           setDateFrom(dates[0]);
           setDateTo(dates[dates.length - 1]);
         }
       })
+      .catch((e) => setLoadError(e.message))
       .finally(() => setLoading(false));
   }, []);
 
-  const loadStats = useCallback(() => {
-    const params = new URLSearchParams();
-    if (player) params.set("player", player);
-    if (dateFrom) params.set("from", dateFrom);
-    if (dateTo) params.set("to", dateTo);
-    fetch(`/api/stats?${params}`)
-      .then((r) => r.json())
-      .then(setStats);
-  }, [player, dateFrom, dateTo]);
-
-  useEffect(() => {
-    if (!loading && dateFrom && dateTo) loadStats();
-  }, [loading, loadStats, dateFrom, dateTo, player]);
+  const stats = useMemo(() => {
+    if (!roster || !games.length || !dateFrom || !dateTo) return null;
+    return computeDashboardStats(games, roster, {
+      player: player || null,
+      from: dateFrom,
+      to: dateTo,
+    });
+  }, [games, roster, player, dateFrom, dateTo]);
 
   const filteredGames = useMemo(() => {
     return games.filter((g) => {
@@ -152,6 +150,13 @@ export default function App() {
       <div className="app loading">
         <div className="loader" aria-hidden />
         <span>Loading stats…</span>
+      </div>
+    );
+
+  if (loadError)
+    return (
+      <div className="app loading">
+        <p className="muted">{loadError}</p>
       </div>
     );
 
